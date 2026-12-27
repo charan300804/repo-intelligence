@@ -156,6 +156,10 @@ repo-intelligence/
     └── test_scan.py      its tests
 ```
 
+## 📄 License
+
+[MIT](LICENSE)
+
 ---
 
 <div align="center">
